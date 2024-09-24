@@ -78,4 +78,5 @@ urlpatterns = [
 ```python
 urlpatterns = [
     path('products/', include('urbanApp.urls')),
-]```
+]
+```
