@@ -40,3 +40,11 @@ class Product(models.Model):
 ```python
 category = models.ForeignKey(Category, on_delete=models.CASCADE)
 ```
+
+## 3. Reglas para Plantillas
+
+- **Herencia de plantillas**: Todas las plantillas deben extender de `base.html` para garantizar un diseño y estilo coherente en toda la aplicación.
+
+```html
+{% extends 'urbanApp/base.html' %}
+```
