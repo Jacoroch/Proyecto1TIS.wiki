@@ -69,3 +69,12 @@ category = models.ForeignKey(Category, on_delete=models.CASCADE)
 urlpatterns = [
     path('products/', ProductListView.as_view(), name='product-list'),
 ]```
+
+- **Organización por aplicaciones**: Cada aplicación debe tener su propio archivo `urls.py` donde se definan las rutas de esa sección específica de la aplicación.
+
+- **Uso de `include()` para rutas de aplicaciones**: En el archivo `urls.py` del proyecto principal, usa la función `include()` para delegar la gestión de rutas a las aplicaciones correspondientes.
+
+```python
+urlpatterns = [
+    path('products/', include('urbanApp.urls')),
+]```
