@@ -11,13 +11,5 @@ Esta guía de estilo establece las reglas que deben seguirse para garantizar un 
   
 - **Comentarios**:
   - Usa comentarios para explicar partes complejas del código.
-  - Comentar solo donde sea necesario, no abuses de los comentarios obvios.
   - Para comentarios de bloques usa `"""` y para comentarios de línea única usa `#`.
 
-```python
-# Ejemplo de comentario de línea
-def funcion_ejemplo():
-    """
-    Este es un ejemplo de función que realiza x acción.
-    """
-    pass
