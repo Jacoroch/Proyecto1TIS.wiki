@@ -22,6 +22,8 @@ UrbanHub no solo facilitará la compra de productos de lujo de una manera eficie
 
 ## 3. Diagrama de Clases
 _(Inserta aquí el diagrama de clases del proyecto)_
+<img width="933" alt="Captura de pantalla 2024-09-24 a la(s) 5 55 16 p  m" src="https://github.com/user-attachments/assets/0b8b0547-5397-4c67-86d4-885a65da6ab3">
+
 
 ## 4. Diagrama de Arquitectura MVT
 _(Inserta aquí el diagrama de arquitectura del proyecto)_
