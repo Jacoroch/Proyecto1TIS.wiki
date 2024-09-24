@@ -10,6 +10,6 @@
 
 ## Secciones
 
-- [Entregable](#enlace-a-la-pagina-del-entregable)
+- [Entregable](https://github.com/Jacoroch/Proyecto1TIS/wiki/Entregable)
 - [Guía de estilo de programación](#enlace-a-la-guia-de-estilo)
 - [Reglas de programación](#enlace-a-las-reglas-de-programacion)
