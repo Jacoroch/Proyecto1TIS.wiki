@@ -8,7 +8,7 @@ En este documento se definen las reglas que deben seguirse al escribir código e
 
 - **Nombramiento claro de vistas**: Las clases de vistas deben tener nombres descriptivos y seguir el formato **`NombreModeloAccionView`** (ejemplo: `ProductListView` o `ProductCreateView`).
 
-- **Extender de `base.html`**: Toda vista que devuelva un HTML debe asegurarse de que las plantillas extiendan de la plantilla base `base.html`. En caso de que no se extienda se debe justificar el por qué.
+- **Extender de `base.html`**: Toda vista que devuelva un HTML debe asegurarse de que las plantillas extiendan de la plantilla base `base.html`. En caso de que no se extienda se debe justificar.
 
 - **Método `get_context_data`**: En las vistas basadas en clases, usa el método `get_context_data` para pasar datos adicionales al contexto de las plantillas.
 
