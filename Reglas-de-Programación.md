@@ -34,3 +34,9 @@ class Product(models.Model):
     name = models.CharField(max_length=255)
     price = models.DecimalField(max_digits=10, decimal_places=2)
     description = models.TextField()
+```
+- **Creación de relaciones**: Usa `ForeignKey` o `ManyToManyField` según corresponda para definir relaciones entre modelos. Siempre definir correctamente la opción `on_delete` en los campos de tipo clave foránea.
+
+```python
+category = models.ForeignKey(Category, on_delete=models.CASCADE)
+```
