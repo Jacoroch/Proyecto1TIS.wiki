@@ -11,5 +11,5 @@
 ## Secciones
 
 - [Entregable](https://github.com/Jacoroch/Proyecto1TIS/wiki/Entregable)
-- [Guía de estilo de programación](#enlace-a-la-guia-de-estilo)
+- [Guía de estilo de programación](https://github.com/Jacoroch/Proyecto1TIS/wiki/Guia-estilo-de-programación)
 - [Reglas de programación](#enlace-a-las-reglas-de-programacion)
