@@ -102,3 +102,20 @@ def calcular_precio_total(productos):
         total += producto.precio
     return total
 ```
+## 7. Buenas Prácticas Generales
+
+- **DRY (Don’t Repeat Yourself)**: Evita la duplicación de código. Usa herencia de plantillas y vistas genéricas cuando sea posible.
+
+- **ETC (Easy to Change)**: El código debe ser fácil de modificar y extender sin afectar otras partes del sistema.
+
+- **Commit y Pull Requests**: Todos los commits deben ser pequeños y contener mensajes descriptivos. Usa pull requests para revisión de código antes de fusionar a la rama principal.
+
+```bash
+git commit -m "Added product creation feature"
+```
+- **Nombres de Ramas**: Usa un esquema claro para nombrar ramas, por ejemplo:
+  - `feature/nombre-descriptivo` para nuevas funcionalidades.
+  - `fix/nombre-descriptivo` para correcciones de errores.
+
+```bash
+git checkout -b feature/product-listing
