@@ -1,4 +1,4 @@
-# Guía de Estilo de Programación - UrbanHub
+
 
 Esta guía de estilo establece las reglas que deben seguirse para garantizar un código limpio, mantenible y coherente en el proyecto **UrbanHub**. Todos los miembros del equipo deben seguir estas pautas al desarrollar.
 
