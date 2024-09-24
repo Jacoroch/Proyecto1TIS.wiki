@@ -22,3 +22,15 @@ def get_context_data(self, **kwargs):
 
 ```python
 product = get_object_or_404(Product, pk=product_id)
+```
+## 2. Reglas para Modelos
+
+- **Nombres de modelos en PascalCase**: Los nombres de los modelos deben seguir la convención `PascalCase`. Ejemplo: `Product`, `Category`.
+
+- **Uso de tipos de campo adecuados**: Selecciona el tipo de campo adecuado para cada atributo. Usa `CharField` para cadenas de texto, `DecimalField` para precios, `DateTimeField` para fechas, etc.
+
+```python
+class Product(models.Model):
+    name = models.CharField(max_length=255)
+    price = models.DecimalField(max_digits=10, decimal_places=2)
+    description = models.TextField()
