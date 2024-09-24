@@ -4,7 +4,7 @@
 
 ## Integrantes del Equipo
 
-- **Martin Betancour **
+- **Martin Betancur**
 - **Daniel Jaramillo**
 - **Jacobo Rodriguez**
 
