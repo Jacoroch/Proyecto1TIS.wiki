@@ -15,7 +15,6 @@ El proyecto busca posicionarse como un referente en el mercado de la moda online
 - **Desarrolladores de software**: Encargados de la creación y mantenimiento de la plataforma, así como la integración de nuevas funcionalidades.
 - **Proveedores y marcas**: Marcas de moda y lujo que ofrecen sus productos a través de la plataforma.
 - **Usuarios finales**: Compradores en línea interesados en productos exclusivos y de alta calidad.
-- **Equipo de marketing**: Responsable de posicionar la plataforma en el mercado digital y de gestionar las campañas de publicidad y relaciones con los clientes.
 
 **Beneficio de la Propuesta:**
 UrbanHub no solo facilitará la compra de productos de lujo de una manera eficiente y sin fricciones, sino que también proporcionará a las marcas un canal de venta exclusivo y dirigido a un público especializado. Los usuarios podrán disfrutar de una plataforma que combina estilo, tecnología y conveniencia, mejorando significativamente su experiencia de compra en línea.
