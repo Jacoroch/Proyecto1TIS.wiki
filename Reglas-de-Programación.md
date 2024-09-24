@@ -48,3 +48,14 @@ category = models.ForeignKey(Category, on_delete=models.CASCADE)
 ```html
 {% extends 'urbanApp/base.html' %}
 ```
+- **Nombres de bloques estándar**: Usa bloques estándar como `{% block content %}`, `{% block title %}` y `{% block scripts %}` para mantener una estructura uniforme en las plantillas.
+
+```html
+{% block title %}Products - UrbanHub{% endblock %}
+```
+
+- **Carga de archivos estáticos**: Usa `{% load static %}` en las plantillas para cargar archivos estáticos como CSS, JavaScript o imágenes.
+
+```html
+<link rel="stylesheet" href="{% static 'urbanApp/style.css' %}">
+```
