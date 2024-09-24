@@ -59,3 +59,13 @@ category = models.ForeignKey(Category, on_delete=models.CASCADE)
 ```html
 <link rel="stylesheet" href="{% static 'urbanApp/style.css' %}">
 ```
+- **Estructura limpia y lógica mínima**: No se debe incluir lógica compleja en las plantillas. Solo se deben usar las estructuras básicas como `{% if %}`, `{% for %}` y `{% include %}`.
+
+## 4. Reglas para Rutas (URLs)
+
+- **Nombres de rutas descriptivos**: Todas las rutas deben tener un nombre único y descriptivo, siguiendo el formato `nombre_modelo_accion`. Ejemplo: `product-list`, `product-detail`, `product-create`.
+
+```python
+urlpatterns = [
+    path('products/', ProductListView.as_view(), name='product-list'),
+]```
