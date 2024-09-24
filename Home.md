@@ -12,4 +12,4 @@
 
 - [Entregable](https://github.com/Jacoroch/Proyecto1TIS/wiki/Entregable)
 - [Guía de estilo de programación](https://github.com/Jacoroch/Proyecto1TIS/wiki/Guia-estilo-de-programación)
-- [Reglas de programación](#enlace-a-las-reglas-de-programacion)
+- [Reglas de programación](https://github.com/Jacoroch/Proyecto1TIS/wiki/Reglas-de-Programación)
