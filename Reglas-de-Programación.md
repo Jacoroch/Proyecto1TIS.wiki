@@ -17,3 +17,8 @@ def get_context_data(self, **kwargs):
     context = super().get_context_data(**kwargs)
     context['title'] = 'Products - UrbanHub'
     return context
+
+- **Uso de `get_object_or_404`**: Siempre que sea necesario obtener un objeto de la base de datos en una vista, usa `get_object_or_404` para manejar correctamente las excepciones de objetos no encontrados.
+
+```python
+product = get_object_or_404(Product, pk=product_id)
