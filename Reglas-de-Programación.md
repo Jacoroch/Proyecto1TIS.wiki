@@ -68,7 +68,8 @@ category = models.ForeignKey(Category, on_delete=models.CASCADE)
 ```python
 urlpatterns = [
     path('products/', ProductListView.as_view(), name='product-list'),
-]```
+]
+```
 
 - **Organización por aplicaciones**: Cada aplicación debe tener su propio archivo `urls.py` donde se definan las rutas de esa sección específica de la aplicación.
 
