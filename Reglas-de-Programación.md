@@ -80,3 +80,25 @@ urlpatterns = [
     path('products/', include('urbanApp.urls')),
 ]
 ```
+## 5. Manejo de Errores
+
+- **Páginas de error personalizadas**: Implementar páginas de error personalizadas para manejar los errores `404`, `500` y otros códigos de estado.
+
+- **Validaciones en formularios**: Validar correctamente los datos en los formularios de creación o edición de objetos, mostrando mensajes de error apropiados.
+
+## 6. Reglas de Estilo de Código
+
+- **PEP8**: Todo el código Python debe seguir las convenciones de estilo de PEP8, incluyendo:
+  - Uso de 4 espacios para la indentación.
+  - Líneas de código de hasta 79 caracteres.
+  - Nombres de variables y funciones en snake_case.
+  - Uso de comentarios donde sea necesario para aclarar el propósito de secciones complejas de código.
+
+```python
+# Comentario explicando la funcionalidad de la siguiente sección
+def calcular_precio_total(productos):
+    total = 0
+    for producto in productos:
+        total += producto.precio
+    return total
+```
