@@ -4,8 +4,8 @@
 
 ## Integrantes del Equipo
 
-- ** Martin Betancour **
-- ** Daniel Jaramillo**
+- **Martin Betancour **
+- **Daniel Jaramillo**
 - **Jacobo Rodriguez**
 
 ## Secciones
