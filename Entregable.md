@@ -45,10 +45,10 @@ Este diagrama ilustra el flujo de trabajo en una aplicación Django basada en el
 - **Templates**: Son responsables de generar la interfaz de usuario en formato HTML.
 - **Base de Datos (sqlite3)**: Almacena y gestiona los datos.
 
-### Tipos de Solicitudes:
+#### Tipos de Solicitudes:
 - **HTTP GET**: Para recuperar datos o páginas.
 - **HTTP POST**: Para enviar datos al servidor, como los formularios.
 
-### Respuesta final:
+#### Respuesta final:
 El navegador recibe el **HTML Response** por la plantilla y lo muestra como una página web interactiva para el usuario.
 
