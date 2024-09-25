@@ -21,6 +21,7 @@ UrbanHub no solo facilitará la compra de productos de lujo de una manera eficie
 
 ## 3. Diagrama de Clases
 <img width="933" alt="Captura de pantalla 2024-09-24 a la(s) 5 55 16 p  m" src="https://github.com/user-attachments/assets/0b8b0547-5397-4c67-86d4-885a65da6ab3">
+
 ## Descripción del Diagrama de Clases
 
 Este diagrama de clases representa los principales componentes del sistema de ecommerce, mostrando las relaciones entre **Customer**, **ShoppingCart**, **Item**, **Order**, y **OrderItem**.
