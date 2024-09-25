@@ -21,6 +21,17 @@ UrbanHub no solo facilitará la compra de productos de lujo de una manera eficie
 
 ## 3. Diagrama de Clases
 <img width="933" alt="Captura de pantalla 2024-09-24 a la(s) 5 55 16 p  m" src="https://github.com/user-attachments/assets/0b8b0547-5397-4c67-86d4-885a65da6ab3">
+## Descripción del Diagrama de Clases
+
+Este diagrama de clases representa los principales componentes del sistema de ecommerce, mostrando las relaciones entre **Customer**, **ShoppingCart**, **Item**, **Order**, y **OrderItem**.
+
+
+### Relaciones Principales:
+- **Customer** tiene una relación 1:1 con **ShoppingCart** y 1:* con **Order**.
+- **ShoppingCart** contiene una lista de **OrderItem**.
+- **Order** contiene una lista de **OrderItem** que representa los ítems comprados.
+- **OrderItem** conecta a **Item** con las órdenes, almacenando la cantidad y el precio del ítem en el momento de la compra.
+- **Customer** puede escribir una **Review** sobre un **Item**.
 
 
 ## 4. Diagrama de Arquitectura MVT
