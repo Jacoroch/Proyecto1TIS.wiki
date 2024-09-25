@@ -2,6 +2,7 @@
 
 ## 1. Logo del equipo
 <img width="830" alt="Captura de pantalla 2024-09-24 a la(s) 11 32 39 p  m" src="https://github.com/user-attachments/assets/00c0c0b0-0f2b-44ea-86b5-9bef54fa8ca7">
+
 ### Logo del Producto
 
 ![WhatsApp Image 2024-09-24 at 18 56 23](https://github.com/user-attachments/assets/752885da-4626-4e10-b60a-35f3cce425c0)
