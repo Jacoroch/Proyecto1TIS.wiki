@@ -1,7 +1,8 @@
 # Entregable
 
 ## 1. Logo del equipo
-_(Inserta aquí el logo del equipo)_
+<img width="830" alt="Captura de pantalla 2024-09-24 a la(s) 11 32 39 p  m" src="https://github.com/user-attachments/assets/00c0c0b0-0f2b-44ea-86b5-9bef54fa8ca7">
+
 
 ## 2. Modelo Verbal Definitivo
 
