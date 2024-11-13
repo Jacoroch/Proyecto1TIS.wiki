@@ -18,7 +18,8 @@ def test_product_creation(self):
 ```
 ### 2. Prueba de Vista de Detalles del Producto
 Esta prueba verifica que la vista de detalles de un producto responda con un código de estado 200 (OK) cuando se accede a ella. Dado que esta vista requiere autenticación, la prueba utiliza el método `force_login` para autenticar al usuario de prueba antes de realizar la solicitud.
-**Método**: test_product_detail_view
+**Método**: `test_product_detail_view`
+
 ```python
 def test_product_detail_view(self):
     self.client.force_login(self.user)
