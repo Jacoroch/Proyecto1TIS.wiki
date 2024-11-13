@@ -34,3 +34,11 @@ Para ejecutar las pruebas, utiliza el siguiente comando en la terminal:
 python manage.py test
 ```
 Django ejecutará todas las pruebas en el proyecto y mostrará los resultados en la terminal. Las pruebas unitarias en este proyecto ayudan a garantizar la integridad y el correcto funcionamiento de las funcionalidades principales, como la creación de productos y el acceso a sus detalles.
+
+### Resultados
+Al ejecutar las pruebas unitarias, se obtuvieron los siguientes resultados:
+
+Ambas pruebas (`test_product_creation` y `test_product_detail_view`) pasaron satisfactoriamente sin errores.
+El código de estado devuelto en la vista de detalles del producto fue 200, indicando que la página es accesible y está protegida correctamente por autenticación.
+La prueba de creación de producto verificó que los datos del producto coincidan con los valores esperados en la base de datos.
+Estos resultados confirman que las funcionalidades principales están operando según lo esperado.
