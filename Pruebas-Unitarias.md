@@ -15,5 +15,6 @@ def test_product_creation(self):
     product = Product.objects.get(name="Producto de Prueba")
     self.assertEqual(product.price, 100.00)
     self.assertEqual(product.description, "Descripción del producto de prueba")
+```
 ### 2. Prueba de Vista de Detalles del Producto
 Esta prueba verifica que la vista de detalles de un producto responda con un código de estado 200 (OK) cuando se accede a ella. Dado que esta vista requiere autenticación, la prueba utiliza el método force_login para autenticar al usuario de prueba antes de realizar la solicitud.
