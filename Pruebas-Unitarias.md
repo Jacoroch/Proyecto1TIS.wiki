@@ -27,3 +27,10 @@ def test_product_detail_view(self):
     response = self.client.get(url)
     self.assertEqual(response.status_code, 200)
 '''
+
+### Ejecución de las Pruebas
+Para ejecutar las pruebas, utiliza el siguiente comando en la terminal:
+```bash
+python manage.py test
+```
+Django ejecutará todas las pruebas en el proyecto y mostrará los resultados en la terminal. Las pruebas unitarias en este proyecto ayudan a garantizar la integridad y el correcto funcionamiento de las funcionalidades principales, como la creación de productos y el acceso a sus detalles.
